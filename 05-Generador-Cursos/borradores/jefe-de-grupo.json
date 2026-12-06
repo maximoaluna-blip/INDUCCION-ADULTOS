@@ -3,7 +3,7 @@
   "title": "Jefe de Grupo: el que acompaña a los adultos",
   "subtitle": "Curso 15 · Nivel 3 de la Línea Política de Adultos",
   "description": "La ficha del Jefe de Grupo leída por su función con los adultos: quién lo nombra y ante quién rinde cuentas, cómo atrae y nombra a su equipo, cómo acompaña los primeros meses de un dirigente, cómo ejerce de asesor natural, cómo decide y reconoce con cada uno, y cómo vive su propio ciclo. Cierra el Nivel 3 y la línea.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🦸",
   "duration": "40 minutos",
   "level": 3,
@@ -262,7 +262,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>¿Quién es el jefe inmediato?</strong> De un jefe de rama, el Jefe de Grupo. Un subjefe de rama responde a los dos: a su jefe de rama, con quien trabaja cada semana, y al Jefe de Grupo, que lo nombró. Pónganse de acuerdo en quién le hace el seguimiento. En cualquier caso, el Jefe de Grupo cuida que el acompañamiento ocurra."
+          "text": "<strong>¿Quién es el jefe inmediato?</strong> De un jefe de rama, el Jefe de Grupo. Un subjefe de rama responde a los dos: a su jefe de rama, con quien trabaja cada semana, y al Jefe de Grupo, que lo nombró. Pónganse de acuerdo en quién le hace el seguimiento. Esa misma relación, vista desde la silla del jefe de rama, la cuenta la línea de Programa de Jóvenes en <a href=\"https://maximoaluna-blip.github.io/INDUCCION-PROGRAMA-JOVENES/02-Plataforma-Web/jefe-de-rama.html\" target=\"_blank\" rel=\"noopener\"><em>Jefe de Rama</em></a>. En cualquier caso, el Jefe de Grupo cuida que el acompañamiento ocurra."
         },
         {
           "type": "method-grid",
