@@ -3,7 +3,7 @@
   "title": "Tu Plan Personal de Desarrollo",
   "subtitle": "Curso 5 de la Ruta de Formación de Adultos en el Movimiento",
   "description": "El curso donde dejas de leer y empiezas a hacer. Vas a entender qué es un Plan Personal, cómo encontrar a tu Asesor Personal, qué es el Acuerdo Mutuo, qué es Talento 360°, y vas a construir TU plan en una herramienta interactiva — listo para imprimir y llevar a tu asesor, con quien escribirás la versión definitiva.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🗺️",
   "duration": "30 minutos",
   "level": 1,
@@ -202,7 +202,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "<strong>⏱️ 6 minutos · 1 idea central:</strong><br>Tu Asesor Personal no te manda: te acompaña. De hecho, la política recomienda que <strong>muchas veces sea tu propio jefe inmediato</strong> (tu jefe de grupo, tu jefe de rama), porque es quien te ve en acción. Lo que cambia no es la persona: cambia el sombrero. Cuando se sienta contigo como asesor, escucha y orienta — no da órdenes."
+          "text": "<strong>⏱️ 6 minutos · 1 idea central:</strong><br>Tu Asesor Personal no te manda: te acompaña. De hecho, la Guía de Acompañamiento y Evaluación recomienda que <strong>muchas veces sea tu propio jefe inmediato</strong> (tu jefe de grupo, tu jefe de rama), porque es quien te ve en acción. Lo que cambia no es la persona: cambia el sombrero. Cuando se sienta contigo como asesor, escucha y orienta — no da órdenes."
         },
         {
           "type": "heading",
@@ -235,7 +235,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "<strong>Mira en tu propio grupo</strong> — la política dice literalmente 'no vayas muy lejos'. Sirve alguien que: te dé <strong>confianza</strong>, ya haya <strong>hecho bien tu mismo tipo de cargo</strong>, esté <strong>llevando su propio Plan Personal</strong>, y <strong>tenga tiempo</strong> para ti",
+            "<strong>Mira en tu propio grupo</strong> — los Tips oficiales para encontrar tu asesor lo dicen literal: 'no vayas muy lejos'. Sirve alguien que: te dé <strong>confianza</strong>, ya haya <strong>hecho bien tu mismo tipo de cargo</strong>, esté <strong>llevando su propio Plan Personal</strong>, y <strong>tenga tiempo</strong> para ti",
             "<strong>Si tu grupo es muy nuevo o pequeño:</strong> pídele orientación a la Comisión Regional de Adultos en el Movimiento Scout (o al Comisionado Regional de Adultos), que en la región dinamiza el acompañamiento y asesora a los jefes",
             "<strong>Busca afinidad:</strong> alguien con quien te sientas cómodo/a hablando con honestidad",
             "<strong>Verifica disponibilidad:</strong> la política pide <strong>tres encuentros formales al año</strong> — al empezar, a los 6 meses y al cierre (el año scout va de marzo a marzo). En medio, charlas cortas cuando las necesites, anotadas en tu bitácora",
@@ -258,7 +258,7 @@
             "<strong>Reuniones cortas, regulares:</strong> los tres encuentros formales del año (al empezar, a los 6 meses y al cierre) más charlas breves cuando las necesites",
             "<strong>Tú llevas la agenda:</strong> tú dices qué necesitas, qué dudas tienes, qué viste avanzar",
             "<strong>Honestidad ante todo:</strong> si no avanzaste, dilo. Si te equivocaste, dilo. Sin juicio",
-            "<strong>Documenta brevemente:</strong> lleva una bitácora corta (la <strong>Bitácora de Acompañamiento al Adulto</strong> es un formato oficial de la biblioteca)"
+            "<strong>Documenta brevemente:</strong> lleva una bitácora corta (la <strong>Bitácora de Acompañamiento al Adulto</strong> es un formato oficial de la biblioteca; también puedes llevarla en Talento 360°)"
           ]
         },
         {

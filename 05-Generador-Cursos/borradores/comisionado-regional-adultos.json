@@ -3,7 +3,7 @@
   "title": "Comisionado Regional de Adultos en el Movimiento",
   "subtitle": "Curso 14 · Nivel 3 de la Línea Política de Adultos",
   "description": "El cargo al que te remitieron los cursos de asesoría, evaluación y Talento 360°: quién nombra al comisionado regional y a quién responde, sus siete funciones, la Comisión y su equipo, cómo dinamiza el modelo de adultos en grupos que no dirige, el trámite vigente de formación y certificación, y su perfil de competencias.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🧭",
   "duration": "40 minutos",
   "level": 3,
@@ -103,7 +103,7 @@
           "items": [
             {
               "title": "🗳️ Lo nombra",
-              "description": "El Jefe Scout Regional, previo aval de la Dirección Nacional de Adultos en el Movimiento. (La ficha del Jefe Regional habla de un visto bueno de la Jefatura Nacional.)",
+              "description": "El Jefe Scout Regional, previo aval de la Dirección Nacional de Adultos en el Movimiento. (La ficha del Jefe Regional, en cambio, le pide solicitar el aval al Jefe Scout Nacional, con visto bueno de la Dirección Nacional.)",
               "color": "#ede7f6",
               "borderColor": "#622599"
             },

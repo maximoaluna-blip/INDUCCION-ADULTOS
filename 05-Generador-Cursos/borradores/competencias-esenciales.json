@@ -3,7 +3,7 @@
   "title": "Las 7 Competencias Esenciales",
   "subtitle": "Curso 4 de la Ruta de Formación de Adultos en el Movimiento",
   "description": "Las 7 competencias que la política espera de todo adulto del movimiento, una por una, con autodiagnóstico interactivo. Al final vas a saber dónde estás fuerte y qué priorizar en tu Plan Personal de Desarrollo. ~40 min, 6 lecciones cortas.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🧠",
   "duration": "40 minutos",
   "level": 1,
@@ -175,7 +175,7 @@
         {
           "type": "heading",
           "level": 4,
-          "text": "Ejemplos de específicas y cuándo aplican"
+          "text": "Algunos ejemplos de específicas (cada ficha del Manual trae más) y cuándo aplican"
         },
         {
           "type": "method-grid",
@@ -876,7 +876,7 @@
             },
             {
               "title": "🎯 Tu prioridad real",
-              "description": "Las áreas de oportunidad — pero no todas a la vez. Idealmente trabaja 2-3 durante el ciclo de tu nombramiento actual (el que fije tu Acuerdo Mutuo: nunca más de 2 años, y en el Grupo casi siempre 1).",
+              "description": "Pocas y bien trabajadas, no muchas a medias: la guía oficial prefiere eso a metas grandes que no alcances a cumplir. Idealmente trabaja 2-3 durante el ciclo de tu nombramiento actual (el que fije tu Acuerdo Mutuo: nunca más de 2 años, y en el Grupo casi siempre 1).",
               "color": "#f3e5f5",
               "borderColor": "#9c27b0"
             }
@@ -907,7 +907,7 @@
         },
         {
           "type": "blockquote",
-          "text": "Llegaste sin la lista. Te vas con la lista, con tu lugar en ella y con tus tres prioridades. Eso es enorme. Continuar es lo natural."
+          "text": "Llegaste sin la lista. Te vas con la lista, con tu lugar en ella y con tus prioridades claras. Eso es enorme. Continuar es lo natural."
         },
         {
           "type": "heading",
@@ -957,7 +957,7 @@
               "Idealmente 4 o 5 en el ciclo de tu nombramiento actual"
             ],
             "correctIndex": 0,
-            "evidencia": "Las áreas de oportunidad — pero no todas a la vez. Idealmente trabaja 2-3 durante el ciclo de tu nombramiento actual"
+            "evidencia": "Idealmente trabaja 2-3 durante el ciclo de tu nombramiento actual"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

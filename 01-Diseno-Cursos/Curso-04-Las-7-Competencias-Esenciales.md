@@ -180,7 +180,7 @@ Las 7 competencias que la política espera de todo adulto del movimiento, una po
 - `info-box` — 💡 Importante: 'área de oportunidad' no significa 'estoy mal'. Significa 'aquí hay espacio para crecer'. Estar en grado 1 o 2 en algo no es fracaso — es un punto de partida claro.
 - `paragraph` — En el Curso 5 — Tu Plan Personal de Desarrollo — el último de la ruta — vas a:
 - `list` (4) — Ver tu perfil pre-cargado (no tendrás que volver a calificarte) · Conocer los 6 elementos del Acuerdo Mutuo y de dónde bajar el formato… · Conocer cómo encontrar y trabajar con tu Asesor Personal · Subir tu plan a Talento 360, la plataforma oficial
-- `blockquote` — Llegaste sin la lista. Te vas con la lista, con tu lugar en ella y con tus tres prioridades. Eso es enorme. Continuar es lo natural.
+- `blockquote` — Llegaste sin la lista. Te vas con la lista, con tu lugar en ella y con tus prioridades claras. Eso es enorme. Continuar es lo natural.
 - `paragraph` — Has terminado los 4 cursos conceptuales de la ruta (Bienvenida, Política, Ciclo y Competencias). Lo que sigue es aterrizaje práctico puro: el Curso 5 te lleva a construir tu Plan Personal real, listo para llevar a tu…
 - `mission-box` — 🎯 Tu compromiso de 5 minutos, antes de cerrar Escríbelo así, con nombre y fecha: «Antes del ___ de ___ le voy a contar a ______ (alguien real de mi grupo) cuál es mi área de oportunidad #1, y le voy a pedir que me diga…
 - **Reflexión:** «Mirando tus 3 áreas de oportunidad: ¿cuál atacarías primero y por qué? Pista: no siempre es la más débil — a veces conviene la que más impacto tiene en tu cargo actual. Si aún no tienes cargo, piensa en el que vas a asumir.»

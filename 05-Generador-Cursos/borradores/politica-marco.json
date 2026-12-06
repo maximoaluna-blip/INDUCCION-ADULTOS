@@ -3,7 +3,7 @@
   "title": "La Política — Marco y Principios",
   "subtitle": "Curso 2 de la Ruta de Formación de Adultos en el Movimiento",
   "description": "El marco que respalda tu rol como adulto voluntario en el movimiento. En 6 lecciones cortas vas a entender qué dice la Política Nacional de Adultos, a quién aplica, cuáles son sus principios y qué herramientas trae para acompañarte. Sin tecnicismos: con ejemplos del día a día de un grupo scout.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "📜",
   "duration": "30 minutos",
   "level": 1,
@@ -191,14 +191,14 @@
             "La <strong>mamá</strong> que se encarga de las inscripciones de la kermesse",
             "El <strong>tesorero</strong>, su asistente, el contador externo",
             "El <strong>asesor</strong> espiritual, si lo hay",
-            "El <strong>rover</strong> de 19 años (joven de la Rama Rover, la última del programa) que está apoyando manada como ayudante",
+            "El <strong>rover</strong> de 19 años (joven de la Rama Rover, la última del programa) que está sirviendo en la manada",
             "Los <strong>jefes</strong> de cada rama y el jefe de grupo",
             "El <strong>presidente</strong> y el <strong>vicepresidente</strong> del consejo"
           ]
         },
         {
           "type": "paragraph",
-          "text": "<strong>A todos ellos les aplica la política.</strong> No solo a los dirigentes operativos. Esto cambia muchas cosas: significa que el rover ayudante de manada tiene derecho a un plan de desarrollo. Ojo: que la política lo cubra no lo vuelve un adulto más del equipo. Sigue siendo un joven de la Rama Rover, protagonista de su propio programa, y en las actividades no cuenta como el adulto responsable de los niños (Política A Salvo del Peligro). Significa que la mamá de la kermesse merece una inducción y un acompañamiento. Significa que el contador externo, aunque sea profesional pago, también está bajo el sistema de gestión."
+          "text": "<strong>A todos ellos les aplica la política.</strong> No solo a los dirigentes operativos. Esto cambia muchas cosas: significa que el rover que sirve en la manada tiene derecho a un plan de desarrollo. Ojo: que la política lo cubra no lo vuelve un adulto más del equipo. Sigue siendo un joven de la Rama Rover, protagonista de su propio programa, y en las actividades no cuenta como el adulto responsable de los niños (Política A Salvo del Peligro). Significa que la mamá de la kermesse merece una inducción y un acompañamiento. Significa que el contador externo, aunque sea profesional pago, también está bajo el sistema de gestión."
         },
         {
           "type": "policy-quote",
@@ -224,8 +224,8 @@
           {
             "text": "Tu grupo arma la lista de convocados a la inducción anual siguiendo el capítulo de sujetos de la política. Según la lección, ¿cuál lista lo cumple?",
             "options": [
-              "El vocal del consejo, el contador externo pago, el rover ayudante de manada y la mamá de las inscripciones.",
-              "El vocal del consejo, el rover ayudante de manada, la mamá de las inscripciones y todos los padres de familia.",
+              "El vocal del consejo, el contador externo pago, el rover que sirve en la manada y la mamá de las inscripciones.",
+              "El vocal del consejo, el rover que sirve en la manada, la mamá de las inscripciones y todos los padres de familia.",
               "El vocal del consejo, el contador externo pago, la mamá de las inscripciones y todos los padres de familia."
             ],
             "correctIndex": 0,
@@ -533,7 +533,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cada competencia se mide en <strong>4 grados</strong>, desde el más básico hasta el de excelencia. Esto te permite saber dónde estás y qué te falta para subir. Los grados están definidos en el <em>Diccionario de Competencias</em> oficial."
+          "text": "Cada una de las <strong>7 competencias esenciales</strong> se mide en <strong>4 grados de dominio</strong>, del primero al cuarto. Esto te permite saber dónde estás y qué te falta para subir. Las competencias específicas no tienen grados: se describen con conductas observables. Todo está en el <em>Diccionario de Competencias</em> oficial."
         },
         {
           "type": "info-box",
@@ -600,7 +600,7 @@
           "ordered": true,
           "items": [
             "<strong>Cartilla Metodológica</strong> — el cómo se hace operativo todo el sistema",
-            "<strong>Diccionario de Competencias</strong> — las 7 esenciales y 29 específicas, con grados y conductas: habla de la persona",
+            "<strong>Diccionario de Competencias</strong> — las 7 esenciales, con sus grados, y las 29 específicas, todas con sus conductas: habla de la persona",
             "<strong>Manual de Cargos, Funciones y Perfiles</strong> — qué se espera de cada cargo: habla del cargo",
             "<strong>Atracción y Vinculación</strong> — cómo buscar y vincular nuevos adultos",
             "<strong>Módulo de Inducción</strong> — para integrar a quien acaba de llegar",

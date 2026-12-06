@@ -3,7 +3,7 @@
   "title": "El Canciller y los reconocimientos",
   "subtitle": "Curso 13 · Nivel 3 de la Línea Política de Adultos",
   "description": "La ficha del Canciller de Grupo y lo que la rodea: un cargo para agradecer, custodiar y registrar lo que el grupo entrega, tramitar hacia arriba lo que decide el comité de estímulos, elegir el estímulo nacional que corresponde, saber quién aprueba hoy y reconocer a tiempo y con reserva. Sirve también al Jefe de Grupo y al Presidente del Consejo.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🎖️",
   "duration": "40 minutos",
   "level": 3,
@@ -378,7 +378,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>🚪 Los que no pasan por el Canciller.</strong> Según el manual de 2020, la <strong>Distinción Flor de Lis</strong>, para quienes forman parte de un Consejo, la solicita el Presidente o un miembro del estamento; la <strong>Orden de San Jorge</strong> y la <strong>Orden de los Caballeros</strong> van por el nivel nacional. Conocerlos igual te sirve: el comité puede sugerirlos a quien corresponde."
+          "text": "<strong>🚪 Los que no pasan por el Canciller.</strong> La <strong>Orden de San Jorge</strong> y la <strong>Orden de los Caballeros</strong> van por el nivel nacional. <strong>Ojo con la Distinción Flor de Lis</strong>, para quienes forman parte de un Consejo: el Reglamento de Grupos la nombra entre las que tramita el Canciller, pero el manual de 2020 dice que la envía el Presidente del Consejo o un miembro del estamento. Acuérdenlo en el comité de estímulos, donde están los dos. Conocerlos igual te sirve: el comité puede sugerirlos a quien corresponde."
         }
       ],
       "reflection": {

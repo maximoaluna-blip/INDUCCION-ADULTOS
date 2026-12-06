@@ -3,7 +3,7 @@
   "title": "El Ciclo del Adulto en el Movimiento",
   "subtitle": "Curso 3 de la Ruta de Formación de Adultos en el Movimiento",
   "description": "El panorama del sistema completo. Cómo se vive un nombramiento de principio a fin: cómo entras (atracción y vinculación), cómo te desempeñas (formación + acompañamiento + evaluación 360°), y qué pasa al final (renovación, reubicación o retiro). Después de este curso podrás ubicar tus competencias y tu plan personal en el panorama correcto.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🔄",
   "duration": "30 minutos",
   "level": 1,
@@ -222,7 +222,7 @@
             },
             {
               "title": "4. Integración",
-              "description": "Período inicial donde el adulto conoce el contexto, el equipo, las dinámicas. NO se le exige desempeño inmediato — se le da espacio para aprender el rol. En paralelo se ponen al día los trámites (abajo te los listamos)."
+              "description": "Período inicial donde el adulto conoce el contexto, el equipo, las dinámicas. NO se le exige desempeño inmediato — se le da espacio para aprender el rol. Aquí empiezan a moverse los trámites de llegada (abajo te los listamos); varios quedan escritos como compromisos tuyos en el Acuerdo Mutuo."
             },
             {
               "title": "5. Compromiso, Acuerdo Mutuo y Nombramiento",
@@ -254,7 +254,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>📋 Los 4 trámites de la Integración</strong> (los mismos para todos, sea cual sea tu cargo):<br>1. Tu hoja de vida en <strong>Talento 360°</strong><br>2. Tu registro en <strong>SiScout</strong><br>3. El curso de inducción general<br>4. Los <strong>4 módulos de A Salvo del Peligro</strong> — estos no son negociables<br><br>¿Cuáles de los 4 tienes al día? Si te falta alguno, ese es el que resuelves esta semana."
+          "text": "<strong>📋 Los 4 trámites de tu llegada</strong> (los mismos para todos, sea cual sea tu cargo; el Acuerdo Mutuo los deja como compromisos tuyos):<br>1. Tu hoja de vida en <strong>Talento 360°</strong><br>2. Tu registro en <strong>SiScout</strong><br>3. El curso de inducción general<br>4. Los <strong>4 módulos de A Salvo del Peligro</strong> — estos no son negociables<br><br>¿Cuáles de los 4 tienes al día? Si te falta alguno, ese es el que resuelves esta semana."
         },
         {
           "type": "info-box",
@@ -463,7 +463,7 @@
             },
             {
               "title": "4. Evaluación",
-              "description": "Quien tiene la responsabilidad formal de certificar tus competencias (típicamente tu asesor + tu jefe inmediato) emite la evaluación final. Ojo: se llama igual que el conjunto («evaluación 360°»), pero es solo esta cuarta mirada, la de quien certifica.",
+              "description": "Tu jefe inmediato y tu asesor personal emiten la evaluación final; con ella y tus evidencias, es tu asesor personal quien certifica tus competencias. Ojo: se llama igual que el conjunto («evaluación 360°»), pero es solo esta cuarta mirada, la de quien certifica.",
               "color": "#e8f5e9",
               "borderColor": "#4caf50"
             }
@@ -560,7 +560,7 @@
           "items": [
             {
               "title": "🔄 Renovación",
-              "description": "Sigues en el mismo cargo. Se firma un nuevo Acuerdo Mutuo, con nuevas metas y un nuevo plan personal. Pasas a un nuevo ciclo en el mismo rol.",
+              "description": "Sigues en el mismo cargo. Se renueva tu nombramiento y el Acuerdo Mutuo se prorroga de común acuerdo, con nuevas metas y un nuevo plan personal. Pasas a un nuevo ciclo en el mismo rol.",
               "color": "#e3f2fd",
               "borderColor": "#2196f3"
             },

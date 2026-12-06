@@ -65,8 +65,8 @@ El marco que respalda tu rol como adulto voluntario en el movimiento. En 6 lecci
 - **Subtemas:** 🤔 Hagamos un ejercicio mental
 - `info-box` — ⏱️ 4 minutos · 1 idea central: Si tienes un cargo o función dentro del grupo o en cualquier nivel de la asociación, te aplica. Sin importar si eres voluntario o profesional, joven o no, jefe o no.
 - `paragraph` — Mira tu grupo y haz una lista mental de todas las personas adultas que cumplen una función. No solo dirigentes. Por ejemplo:
-- `list` (7) — El vocal que asiste a las reuniones del consejo y opina pero no tiene… · La mamá que se encarga de las inscripciones de la kermesse · El tesorero, su asistente, el contador externo · El asesor espiritual, si lo hay · El rover de 19 años que está apoyando manada como ayudante · Los jefes de cada rama y el jefe de grupo · El presidente y el vicepresidente del consejo
-- `paragraph` — A todos ellos les aplica la política. No solo a los dirigentes operativos. Esto cambia muchas cosas: significa que el rover ayudante de manada tiene derecho a un plan de desarrollo. Significa que la mamá de la kermesse…
+- `list` (7) — El vocal que asiste a las reuniones del consejo y opina pero no tiene… · La mamá que se encarga de las inscripciones de la kermesse · El tesorero, su asistente, el contador externo · El asesor espiritual, si lo hay · El rover de 19 años que está sirviendo en la manada · Los jefes de cada rama y el jefe de grupo · El presidente y el vicepresidente del consejo
+- `paragraph` — A todos ellos les aplica la política. No solo a los dirigentes operativos. Esto cambia muchas cosas: significa que el rover que sirve en la manada tiene derecho a un plan de desarrollo. Significa que la mamá de la kermesse…
 - `policy-quote` — «La presente política cubre a todos los adultos y jóvenes adultos, voluntarios o profesionales, que desempeñan cargos o funciones en la Asociación Scouts de Colombia, en cualquiera de sus niveles.» — *Política Nacional de Adultos en el Movimiento, Cap. 2 'Los Sujetos de la Política', p. 3*
 - `info-box` — 🚪 ¿Y si ayudo pero todavía no tengo cargo ni función? Si ya cumples una función, aunque sea pequeña (como las inscripciones de la kermesse), la política te cubre. Si apenas estás llegando, estás en la fase de inducción de adultos voluntarios nuevos. La Dirección Nacional de Adultos en el Movimiento (DNAM la organiza en nueve pasos que acompaña quien te va a tener en su equipo: van desde registrar tu hoja de vida en Talento 360° y firmar el Compromiso de Acuerdo Mutuo hasta escoger asesor personal y tener seguimiento los tres primeros meses. El Curso 3 te muestra los primeros.
 - `info-box` — 💡 Implicación práctica: Si hay alguien en tu grupo que cumple un rol pero 'no lo ven como adulto del movimiento' (por ejemplo, una mamá de comité o un asesor externo), tienes ahora un argumento oficial para integrarlo:…
@@ -76,7 +76,7 @@ El marco que respalda tu rol como adulto voluntario en el movimiento. En 6 lecci
      - Solo los dirigentes de rama y el jefe de grupo, que son quienes trabajan directamente con los chicos y aplican el método
      - Todos los que ejercen un cargo o una función: también el vocal, el tesorero, el contador externo y el rover ayudante ✅
      - Los dirigentes y el consejo de grupo; los apoyos ocasionales y los contratistas externos quedan por fuera porque no tienen un nombramiento formal
-  2. Un rover de 19 años que apoya como ayudante en manada, ¿es 'adulto del movimiento' para efectos de esta política?
+  2. Un rover de 19 años que sirve en la manada, ¿es 'adulto del movimiento' para efectos de esta política?
      - No: como es rover, solo le aplica el programa de jóvenes
      - Sí, porque desempeña una función dentro de la asociación ✅
      - Solo si pasa los 21 años
@@ -134,7 +134,7 @@ El marco que respalda tu rol como adulto voluntario en el movimiento. En 6 lecci
 - `method-grid` (3) — Saber · Hacer · Ser
 - `policy-quote` — «La competencia es definida como una característica subyacente en el adulto, que está causalmente relacionada con un estándar de efectividad y/o un desempeño superior en su cargo o función. — Característica subyacente: parte profunda de la personalidad, que pr…» — *Política Nacional de Adultos en el Movimiento, Cap. 4 'Gestión por Competencias', p. 7 (cita a Spencer y Spencer)*
 - `paragraph` — En palabras simples: una competencia no es lo que sabes de memoria. Es algo tuyo, tu manera de actuar, que permite anticipar si vas a hacer bien tu cargo.
-- `paragraph` — Cada competencia se mide en 4 grados, desde el más básico hasta el de excelencia. Esto te permite saber dónde estás y qué te falta para subir. Los grados están definidos en el Diccionario de Competencias oficial.
+- `paragraph` — Cada una de las 7 competencias esenciales se mide en 4 grados de dominio, del primero al cuarto; las específicas no tienen grados, se describen con conductas observables. Esto te permite saber dónde estás y qué te falta para subir. Los grados están definidos en el Diccionario de Competencias oficial.
 - `info-box` — 🔮 Adelanto: En el Curso 3 verás el Ciclo del Adulto — cómo todas estas piezas (competencias, plan, asesor, evaluación) se viven en el tiempo. En el Curso 4 profundizarás las 7 competencias esenciales con su autodiagnóst…
 - `video` — politica-marco/videos/02_competencias.mp4
 - **Reflexión:** «Identifica una competencia que tienes en tu vida profesional o personal pero que NO estás aplicando en tu rol del grupo. ¿Por qué no la aplicas?»

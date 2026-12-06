@@ -3,7 +3,7 @@
   "title": "Ser consejero de grupo",
   "subtitle": "Curso 12 · Nivel 3 de la Línea Política de Adultos",
   "description": "La ficha del Consejero Scout de Grupo leída desde los adultos: tu silla en el Consejo y con quién no puedes compartirla, lo común a los cinco consejeros y lo propio de cada dignidad, cómo fomentar, apoyar y vigilar la gestión de los adultos sin conducir el programa, cómo acompañar su desarrollo, cómo es tu propio ciclo y cómo comunicar por el conducto regular.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🏛️",
   "duration": "40 minutos",
   "level": 3,
@@ -545,7 +545,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>⚖️ Conflicto de intereses.</strong> El Reglamento Nacional pide a todo miembro declarar de inmediato cualquier situación en la que sus intereses —también los familiares o de amistad— puedan influir, o parecer influir, en una decisión (Art. 82). Y quien está en conflicto no participa en la discusión ni en la decisión sobre ese tema (Art. 83)."
+          "text": "<strong>⚖️ Conflicto de intereses.</strong> El Reglamento Nacional pide a todo miembro declarar de inmediato cualquier situación en la que sus intereses —también los familiares o de amistad— puedan influir, o parecer influir, en una decisión (Arts. 68 y 82). Y quien está en conflicto no participa en la discusión ni en la decisión sobre ese tema (Art. 83)."
         },
         {
           "type": "paragraph",

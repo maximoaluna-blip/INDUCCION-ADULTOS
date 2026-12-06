@@ -98,7 +98,7 @@ el *Manual de Cargos* (ficha 2.1.5) dice que lo nombra la **Asamblea de Grupo**:
 que nombra el Jefe de Grupo. La excepción al comité ya no pone un ejemplo inventado («los que se eligen en asamblea»): dice,
 cargo por cargo, quién nombra según el *Manual*. La lección 5 se llama **«Integrar y acompañar el inicio»**, lleva un recuadro
 sobre el **orden** (PNAM: integración antes del acuerdo; guía 2025: el acuerdo dentro de la inducción) y los tres meses son
-**recomendación** de la guía. Cargo nuevo: primero el **CSN**, después la DNAM hace el perfil. La entrevista **debe quedar
+**recomendación** de la guía. Cargo nuevo: primero el trámite que fijan las normas de la Asociación (*Procedimiento para Requisición*, p. 7), después se le pide el perfil a la DNAM (*Atracción y Vinculación* §1.2, p. 5); ninguna fuente nombra al CSN para un cargo de Grupo (corregido el 06-12-2026). La entrevista **debe quedar
 grabada**.
 
 **Pedagógica (3 altos · 7 medios · 7 bajos).** Cuatro preguntas de memoria pasaron a aplicación; se bajó la «fuga de

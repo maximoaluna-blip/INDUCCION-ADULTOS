@@ -3,7 +3,7 @@
   "title": "Bienvenida al Movimiento de Adultos",
   "subtitle": "Curso 1 de la Ruta de Formación de Adultos en el Movimiento",
   "description": "El primer paso. Si llegaste al grupo scout sin saber muy bien qué te tocaba hacer, este curso es tu punto de entrada. En 45 minutos vas a entender por qué estás aquí, qué se espera de ti, y cómo lo que haces de verdad importa. Sin tecnicismos. Sin compromisos pesados. Solo claridad.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "icon": "🦸",
   "duration": "45 minutos",
   "level": 1,
@@ -192,7 +192,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>📖 Dos palabras que vas a oír mucho</strong><br>El <strong>Consejo de Grupo</strong> administra el grupo scout entre una asamblea y otra. Se reúne al menos una vez al mes y, entre otras cosas, vela por que los adultos del grupo estén apoyados y acompañados. Lo integran los <strong>consejeros y consejeras</strong>. A los adultos los nombra la Asamblea de Grupo. Algunos tienen una dignidad (presidente, vicepresidente, secretario, intendente); los demás son <strong>vocales</strong>. Ojo: no es el consejo de patrulla de los jóvenes ni un orientador escolar."
+          "text": "<strong>📖 Dos palabras que vas a oír mucho</strong><br>El <strong>Consejo de Grupo</strong> administra el grupo scout entre una asamblea y otra. Se reúne al menos una vez al mes y, entre otras cosas, vela por que los adultos del grupo estén apoyados y acompañados. Lo integran los <strong>consejeros y consejeras</strong>. A los consejeros los elige la Asamblea de Grupo. Algunos tienen una dignidad (presidente, vicepresidente, secretario, intendente); los demás son <strong>vocales</strong>. Ojo: no es el consejo de patrulla de los jóvenes ni un orientador escolar."
         }
       ],
       "reflection": {
@@ -219,7 +219,7 @@
               "Que a él lo nombró el Jefe Regional, y que el Consejo se reúne al menos cada quince días"
             ],
             "correctIndex": 0,
-            "evidencia": "Se reúne al menos una vez al mes y, entre otras cosas, vela por que los adultos del grupo estén apoyados y acompañados. Lo integran los consejeros y consejeras. A los adultos los nombra la Asamblea de Grupo."
+            "evidencia": "Se reúne al menos una vez al mes y, entre otras cosas, vela por que los adultos del grupo estén apoyados y acompañados. Lo integran los consejeros y consejeras. A los consejeros los elige la Asamblea de Grupo."
           }
         ],
         "nextLabel": "Continuar a Lección 2 →"
