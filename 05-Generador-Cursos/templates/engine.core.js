@@ -766,7 +766,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -884,7 +884,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -945,7 +945,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -1065,7 +1065,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -1101,7 +1102,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

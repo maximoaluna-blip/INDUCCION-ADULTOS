@@ -466,7 +466,7 @@ function renderReflection(moduleId, reflection) {
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>${reflection.prompt}</p>
-                    <textarea id="reflection-${moduleId}" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(${moduleId}, this.value)"></textarea>
+                    <textarea id="reflection-${moduleId}" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(${moduleId}, this.value)"></textarea>
                 </div>`;
 }
 
@@ -557,7 +557,7 @@ function buildRegistrationModule(course) {
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>

@@ -958,7 +958,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1139,7 +1139,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>En el Curso 3 quizá averiguaste cuándo termina tu nombramiento. Da un paso más: ¿cuántos meses faltan, y qué conversación tendría que ocurrir antes, y con quién (por su cargo, no por su nombre)? Si no sabes cuánto falta, ¿dónde lo buscarías esta semana?</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 1</h3>
@@ -1218,7 +1218,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Si hoy terminara tu periodo, ¿cuál de los tres caminos elegirías y qué parte de tu última evaluación —o de lo que sabes de tu desempeño— lo respalda? Si no tienes evaluación, ¿con qué lo decidirías?</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1305,7 +1305,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Imagina que eres el asesor o el jefe inmediato de un adulto cuya evaluación no dio lo esperado. Sin pensar en nadie en particular: ¿con qué frase abrirías la primera conversación para que se oiga «plan de mejora» y no «fuera»? Escríbela tal como la dirías.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1379,7 +1379,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa en cómo se suelen cerrar los cargos en tu grupo, sin señalar a nadie. Escribe un gesto concreto y de poco costo que tú, desde tu cargo, podrías proponer para que el próximo cierre diga «gracias», y en qué momento del año lo harías.</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1451,7 +1451,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Si mañana tuvieras que entregar tu cargo, ¿qué es lo que solo tú sabes y no está escrito en ningún lado? Escribe una cosa concreta que podrías dejar documentada esta semana.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1532,7 +1532,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mira las tres columnas de esta lección y elige la que más probablemente te toque al cierre de tu periodo actual. ¿Qué te llevarías de tu plan de hoy al ciclo siguiente, o qué dejarías escrito para quien te siga? Escribe una cosa.</p>
-                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(7, this.value)"></textarea>
+                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(7, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6 — Cierre del Curso 10</h3>
@@ -2237,7 +2237,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2250,7 +2251,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -3033,7 +3034,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -3151,7 +3152,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -3212,7 +3213,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -3332,7 +3333,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -3368,7 +3370,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {
